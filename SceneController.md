@@ -13,3 +13,31 @@ This class do finding on the scene all GameObjects with class **ControllerBase**
 * Init founded Controllers
 * Execute **PreInitExecutionQueue**
 * Invoke Init function of SceneController
+
+# SceneController Features
+1. From yours Controllers you can add IEnumerator method to PreInitExecutionQueue
+```C#
+ public Queue<IEnumerator> PreInitExecutionQueue
+```
+2. You can get access to other controllers using these functions:
+```C#
+  public T Get<T>() where T : ControllerBase
+  public ControllerBase Get(Type controllerType)
+  public bool TryGet<T>(out T controller) where T : ControllerBase
+```
+3. You can set Enable state to Controllers
+```C#
+  public void Enable<T>() where T : ControllerBase
+  public void Disable<T>() where T : ControllerBase
+```
+
+# SceneController Example
+```C#
+public class TestSceneController : SceneControllerBase 
+{
+	public override IEnumerator Init()
+	{
+		yield return null;
+	}
+}
+```
