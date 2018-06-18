@@ -2,7 +2,7 @@
 On each scene, you must create the class which inherited from SceneControllerBase and it to GameObject on the scene. This class is the start point of the workflow on the scene. 
 The second step is to add scene name to this script on the scene. (_This option will be removed in future_)
 
-This class do finding on the scene all GameObjects with class **ControllerBase**, add it to the dictionary, inject managers and init ControllerBase.
+This class do finding on the scene all GameObjects with class **[ControllerBase](https://github.com/Feynmen/UniversalUnityArchitecture/wiki/Controller)**, add it to the dictionary, inject managers and init ControllerBase.
 
 # SceneControllerBase Initialization workflow
 1. Unity Awake
