@@ -11,4 +11,5 @@ Here you can see Workflow
 * [View](https://github.com/Feynmen/UniversalUnityArchitecture/wiki/View)
 5. [Components](https://github.com/Feynmen/UniversalUnityArchitecture/wiki/Components)
 6. [Editor](https://github.com/Feynmen/UniversalUnityArchitecture/wiki/Editor-Scripts)
-7. [Tools](https://github.com/Feynmen/UniversalUnityArchitecture/wiki/Tools)
+7. [Helpers](https://github.com/Feynmen/UniversalUnityArchitecture/wiki/Helpers)
+8. [Tools](https://github.com/Feynmen/UniversalUnityArchitecture/wiki/Tools)
