@@ -9,3 +9,13 @@ You have two functions for access to managers:
 ```
 
 When Unity invoke OnApplicationQuit, in all managers will execute function **Release**
+
+# ApplicationSystem
+This script inherited from CoreSystem. The main goal of this script is to init CoreSystem in Awake Unity function and be DontDestroyOnLoad. Also at Start Unity function:
+```C#
+Screen.sleepTimeout = SleepTimeout.NeverSleep;
+```
+You can start Coroutine using this script by:
+```C#
+public static Coroutine StartMainCoroutine(IEnumerator enumerator)
+```
