@@ -1,5 +1,25 @@
 # Managers
 The main logic of Managers is creating some instances which will contain the logic of features which will be needed in all application lifetime. For example Server Communication Logic.
+# Example Manager
+```C#
+public class TestManager : IManager
+{
+	public void Init()
+	{
+			
+	}
+
+	public void Release()
+	{
+			
+	}
+
+	public void ShowTestMessage()
+	{
+		Debug.Log("Test message");
+	}
+}
+```
 # IManager
 ```C#
 public interface IManager: IInitializable, IReleaseble
