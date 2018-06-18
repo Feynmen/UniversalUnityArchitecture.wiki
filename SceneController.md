@@ -7,10 +7,10 @@ This class do finding on the scene all GameObjects with class **[ControllerBase]
 # SceneControllerBase Initialization workflow
 1. Unity Awake
 * Finding class which inherited from CoreSystem and add reference. (In **Editor** mode you mustn't add ApplicationSystem into the current scene. ApplicationSystem will be Instantiate to the scene from the path in variable **DEBUG_APPSYS_PREFAB_PATH** )
-* Adding SceneController reference into founded Controllers using Injection 
+* Adding SceneController reference into founded [Controllers](https://github.com/Feynmen/UniversalUnityArchitecture/wiki/Controller) using Injection 
 2. Unity IEnumerator Start
-* Adding Managers reference into founded Controllers which using Injection attribute
-* Init founded Controllers
+* Adding Managers reference into founded [Controllers](https://github.com/Feynmen/UniversalUnityArchitecture/wiki/Controller) which using Injection attribute
+* Init founded [Controllers](https://github.com/Feynmen/UniversalUnityArchitecture/wiki/Controller)
 * Execute **PreInitExecutionQueue**
 * Invoke Init function of SceneController
 
