@@ -1,1 +1,2 @@
-# SubController
+# SubControllerBase
+This class you can use if you want to separate the logic of your controller. You must manually initialize SubControllers like [Views](https://github.com/Feynmen/UniversalUnityArchitecture/wiki/View)
