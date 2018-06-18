@@ -4,5 +4,5 @@
 * Show()
 * Hide()
 # Time
-* GetTotalTime(uint seconds)
-* ToTotalTime()
+* GetTotalTime(uint seconds) - return formated string (00:00) Minutes:Seconds
+* ToTotalTime() - return formated string (00:00) Minutes:Seconds
