@@ -1,6 +1,6 @@
 # ControllerBase Description
 In your scene, you can create Controller for doing some actions, for example, VideoPlayerController or MainMenuController.
-In a controller, you need to describe a logic and connect it to View. If you have large logic, you can separate it using **SubControllerBase**
+In a controller, you need to describe a logic and connect it to **View**. If you have large logic, you can separate it using **SubControllerBase**
 
 # ControllerBase Features
 * You can access to SceneController using protected variable or function
